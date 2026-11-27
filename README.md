@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:2563EB&height=190&section=header&text=Mohamed%20Salah%20Hussein&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20.NET%20%C2%B7%20Clean%20Architecture%20%C2%B7%20AI%20Systems&descAlignY=58&descSize=17" alt="Mohamed Salah Hussein" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:2563EB&height=190&section=header&text=Mohamed%20Salah%20Hussein&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=17" alt="Mohamed Salah Hussein" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-salah-devx"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -13,13 +13,6 @@
   <a href="https://github.com/MohamedSalah41?tab=followers"><img src="https://img.shields.io/github/followers/MohamedSalah41?label=Followers&logo=github&color=512BD4&style=flat" alt="GitHub followers" /></a>
 </p>
 
-<p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#achievements">Achievements</a>
-</p>
-
 <br/>
 
 ## About
@@ -31,6 +24,22 @@ I build backends where **correctness matters**: money that is never double-spent
 | 🎓 **Education** | B.Sc. Computer Science, King Salman International University (2025) |
 | 🏫 **Training** | Information Technology Institute (ITI): Professional Development & BI-Infused CRM diploma, completed |
 | 🎤 **Teaching** | Former volunteer problem-solving coach on [YouTube](https://www.youtube.com/@Anti-Problems) |
+| 🌐 **Languages** | Arabic (native) · English (B2, upper-intermediate, working toward C1) |
+
+<br/>
+
+## GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedSalah41&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&hide=stars&custom_title=Commits%20%26%20Contributions" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedSalah41&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/search/MohamedSalah41/commits?label=Commits&logo=git&logoColor=white&color=F05032&style=flat" alt="Commits" />
+  <img src="https://img.shields.io/github/stars/MohamedSalah41?affiliations=OWNER&label=Stars&logo=github&color=E3B341&style=flat" alt="Stars" />
+  <img src="https://img.shields.io/badge/Repos-worked%20on-2563EB?style=flat&logo=github&logoColor=white" alt="Repos" />
+</p>
 
 <br/>
 
